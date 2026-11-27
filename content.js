@@ -11,7 +11,12 @@ window.SITE_CONTENT = {
   brand: {
     name: "GiffyShop",
     short: "GS",
-    avatar: "assets/giffyshop-logo.png"
+    avatar: "assets/giffyshop-avatar-v2.png"
+  },
+  categoryImages: {
+    currency: "assets/category-currency.png",
+    items: "assets/category-items.png",
+    help: "assets/category-help.png"
   },
   links: {
     telegram: "https://t.me/robruncreator",
