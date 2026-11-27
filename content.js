@@ -67,6 +67,7 @@ window.SITE_CONTENT = {
 
 // Тексты текущего бренда. Их можно менять так же, как остальные настройки выше.
 Object.assign(window.SITE_CONTENT.text.ru, {
+  heroTitle: "Преимущество,<br><em>которое чувствуешь.</em>",
   eyebrow: "GiffyShop — сервис для игроков ROB RUN",
   trust1: "Прямая связь", trust1s: "в Telegram",
   trust2: "Защищённая сделка", trust2s: "через FunPay",
@@ -85,6 +86,7 @@ Object.assign(window.SITE_CONTENT.text.ru, {
   nearest: "Расчёт по тарифной сетке"
 });
 Object.assign(window.SITE_CONTENT.text.en, {
+  heroTitle: "An advantage<br><em>you can feel.</em>",
   eyebrow: "GiffyShop — service for ROB RUN players",
   trust1: "Direct contact", trust1s: "via Telegram",
   trust2: "Protected deal", trust2s: "via FunPay",
