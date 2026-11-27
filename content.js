@@ -9,9 +9,9 @@ window.SITE_CONTENT = {
     yandexMetrikaId: ""
   },
   brand: {
-    name: "ROB RUN CREATOR",
-    short: "RRC",
-    avatar: "assets/rob-run-creator-logo.png"
+    name: "GiffyShop",
+    short: "GS",
+    avatar: "assets/giffyshop-logo.png"
   },
   links: {
     telegram: "https://t.me/robruncreator",
@@ -25,27 +25,27 @@ window.SITE_CONTENT = {
     { label: "Lolzteam", link: "lolzteam", style: "ghost" }
   ],
   products: [
-    {icon:"🎥",ru:"Заполнение экшен-камер",en:"Action camera filling",price:324.93,cat:"items"},
-    {icon:"🚗",ru:"Автомобиль под заказ",en:"Custom vehicle",price:324.44,cat:"items"},
-    {icon:"📦",ru:"Сбор предметов по вашему списку",en:"Collecting items from your list",price:214.96,cat:"items"},
-    {icon:"🧪",ru:"Реагенты для производства",en:"Production reagents",price:33.49,cat:"items"},
-    {icon:"🔑",ru:"Игровые ключи и ключ-карты",en:"Keys and key cards",price:49.99,cat:"items"},
-    {icon:"💻",ru:"Декодеры под заказ",en:"Custom decoders",price:49.99,cat:"items"},
-    {icon:"🏆",ru:"Золотой комплект экипировки",en:"Golden equipment set",price:764.86,cat:"items"},
-    {icon:"🏡",ru:"Документ на участок нужного уровня",en:"Land deed of the required level",price:269.95,cat:"items"},
-    {icon:"⏱️",ru:"Драйвер на час — задания и прокачка",en:"One-hour driver — quests and leveling",price:287.77,cat:"help"},
-    {icon:"🎮",ru:"Помощь новичку — механики и транспорт",en:"New player help — mechanics and vehicles",price:229.22,cat:"help"},
-    {icon:"🚀",ru:"Старт после вайпа — развитие в пати",en:"Post-wipe start — party progression",price:229.22,cat:"help"},
-    {icon:"🌙",ru:"Ночной драйвер для игровых задач",en:"Night driver for game tasks",price:463.43,cat:"help"},
-    {icon:"🏘️",ru:"Рейд соседней базы в пати",en:"Party raid on a neighboring base",price:463.43,cat:"help"},
-    {icon:"🗺️",ru:"Поиск игровой базы по нику персонажа",en:"Find a base by character nickname",price:287.77,cat:"help"},
-    {icon:"🌱",ru:"Фарм кустов на вашем сервере",en:"Bush farming on your server",price:35.99,cat:"help"},
-    {icon:"🧙",ru:"Маг в вашу пати на 1 час",en:"Mage in your party for 1 hour",price:580.54,cat:"help"},
-    {icon:"💰",ru:"Фарм 100 тыс. игровой валюты",en:"Farm 100K in-game currency",price:32.79,cat:"currency",amount:0.1},
-    {icon:"💰",ru:"Фарм 500 тыс. игровой валюты",en:"Farm 500K in-game currency",price:140.53,cat:"currency",amount:0.5},
-    {icon:"💰",ru:"Фарм 2 млн игровой валюты",en:"Farm 2M in-game currency",price:556.26,cat:"currency",amount:2},
-    {icon:"💰",ru:"Фарм 3 млн игровой валюты",en:"Farm 3M in-game currency",price:936.86,cat:"currency",amount:3},
-    {icon:"💰",ru:"Фарм 4 млн игровой валюты",en:"Farm 4M in-game currency",price:1113,cat:"currency",amount:4},
+    {icon:"🎥",ru:"Заполнение экшен-камер",en:"Action camera filling",price:325,cat:"items"},
+    {icon:"🚗",ru:"Автомобиль под заказ",en:"Custom vehicle",price:325,cat:"items"},
+    {icon:"📦",ru:"Сбор предметов по вашему списку",en:"Collecting items from your list",price:215,cat:"items"},
+    {icon:"🧪",ru:"Реагенты для производства",en:"Production reagents",price:35,cat:"items"},
+    {icon:"🔑",ru:"Игровые ключи и ключ-карты",en:"Keys and key cards",price:50,cat:"items"},
+    {icon:"💻",ru:"Декодеры под заказ",en:"Custom decoders",price:50,cat:"items"},
+    {icon:"🏆",ru:"Золотой комплект экипировки",en:"Golden equipment set",price:765,cat:"items"},
+    {icon:"🏡",ru:"Документ на участок нужного уровня",en:"Land deed of the required level",price:270,cat:"items"},
+    {icon:"⏱️",ru:"Драйвер на час — задания и прокачка",en:"One-hour driver — quests and leveling",price:290,cat:"help"},
+    {icon:"🎮",ru:"Помощь новичку — механики и транспорт",en:"New player help — mechanics and vehicles",price:230,cat:"help"},
+    {icon:"🚀",ru:"Старт после вайпа — развитие в пати",en:"Post-wipe start — party progression",price:230,cat:"help"},
+    {icon:"🌙",ru:"Ночной драйвер для игровых задач",en:"Night driver for game tasks",price:465,cat:"help"},
+    {icon:"🏘️",ru:"Рейд соседней базы в пати",en:"Party raid on a neighboring base",price:465,cat:"help"},
+    {icon:"🗺️",ru:"Поиск игровой базы по нику персонажа",en:"Find a base by character nickname",price:290,cat:"help"},
+    {icon:"🌱",ru:"Фарм кустов на вашем сервере",en:"Bush farming on your server",price:40,cat:"help"},
+    {icon:"🧙",ru:"Маг в вашу пати на 1 час",en:"Mage in your party for 1 hour",price:585,cat:"help"},
+    {icon:"💰",ru:"Фарм 100 тыс. игровой валюты",en:"Farm 100K in-game currency",price:35,cat:"currency",amount:0.1},
+    {icon:"💰",ru:"Фарм 500 тыс. игровой валюты",en:"Farm 500K in-game currency",price:145,cat:"currency",amount:0.5},
+    {icon:"💰",ru:"Фарм 2 млн игровой валюты",en:"Farm 2M in-game currency",price:560,cat:"currency",amount:2},
+    {icon:"💰",ru:"Фарм 3 млн игровой валюты",en:"Farm 3M in-game currency",price:940,cat:"currency",amount:3},
+    {icon:"💰",ru:"Фарм 4 млн игровой валюты",en:"Farm 4M in-game currency",price:1115,cat:"currency",amount:4},
     {icon:"💰",ru:"Фарм 5 млн игровой валюты",en:"Farm 5M in-game currency",price:1405,cat:"currency",amount:5}
   ],
   text: {
@@ -59,3 +59,41 @@ window.SITE_CONTENT = {
     {ru:["Где посмотреть отзывы?","Актуальные отзывы находятся в профиле продавца на FunPay."],en:["Where can I see reviews?","Current reviews are on the seller's FunPay profile."]}
   ]
 };
+
+// Тексты текущего бренда. Их можно менять так же, как остальные настройки выше.
+Object.assign(window.SITE_CONTENT.text.ru, {
+  eyebrow: "GiffyShop — сервис для игроков ROB RUN",
+  trust1: "Прямая связь", trust1s: "в Telegram",
+  trust2: "Защищённая сделка", trust2s: "через FunPay",
+  trust3: "Больше способов", trust3s: "Telegram, FunPay, Lolzteam",
+  platformLabel: "Удобно и безопасно",
+  platformTitle: "Выберите площадку для заказа",
+  platformText: "Напишите напрямую в Telegram или оформите сделку через профиль продавца на FunPay и Lolzteam.",
+  catalogLabel: "Каталог GiffyShop",
+  calcLabel: "Быстрый расчёт до 30 млн",
+  calcIntro: "Выберите количество до 30 млн — покажем расчёт по актуальной тарифной сетке.",
+  cp2: "Заказ через Telegram, FunPay или Lolzteam",
+  s2: "Выберите площадку", s2p: "Напишите в Telegram или откройте FunPay либо Lolzteam.",
+  finalTitle: "Ваш следующий апгрейд<br><em>начинается в GiffyShop.</em>",
+  finalPlatforms: "Заказывайте там, где вам удобнее: Telegram, FunPay или Lolzteam.",
+  disclaimer: "GiffyShop — независимый сервис игроков. Не является официальным сайтом ROB RUN, Kefir или Steam.",
+  nearest: "Расчёт по тарифной сетке"
+});
+Object.assign(window.SITE_CONTENT.text.en, {
+  eyebrow: "GiffyShop — service for ROB RUN players",
+  trust1: "Direct contact", trust1s: "via Telegram",
+  trust2: "Protected deal", trust2s: "via FunPay",
+  trust3: "More options", trust3s: "Telegram, FunPay, Lolzteam",
+  platformLabel: "Easy and secure",
+  platformTitle: "Choose where to order",
+  platformText: "Message us on Telegram or use the seller profile on FunPay and Lolzteam.",
+  catalogLabel: "GiffyShop catalog",
+  calcLabel: "Quick estimate up to 30M",
+  calcIntro: "Choose up to 30M to get an estimate from the current pricing grid.",
+  cp2: "Order via Telegram, FunPay or Lolzteam",
+  s2: "Choose a marketplace", s2p: "Message us on Telegram or open FunPay or Lolzteam.",
+  finalTitle: "Your next upgrade<br><em>starts at GiffyShop.</em>",
+  finalPlatforms: "Order where it suits you: Telegram, FunPay or Lolzteam.",
+  disclaimer: "GiffyShop is an independent player service. Not an official ROB RUN, Kefir or Steam website.",
+  nearest: "Pricing grid estimate"
+});
