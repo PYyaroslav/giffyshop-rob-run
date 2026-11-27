@@ -4,6 +4,10 @@
   Для новой позиции скопируйте одну строку внутри products и замените значения.
 */
 window.SITE_CONTENT = {
+  analytics: {
+    // Вставьте сюда номер счётчика Яндекс Метрики, например: "12345678"
+    yandexMetrikaId: ""
+  },
   brand: {
     name: "ROB RUN CREATOR",
     short: "RRC",
